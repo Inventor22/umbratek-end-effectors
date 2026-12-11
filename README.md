@@ -12,8 +12,9 @@ End effectors for the Umbratek UTRA 6-1000 robotic arm. The arm itself, its cart
 | [Quick-Change Pen Holder v2](Quick-Change%20Pen%20Holder%20v2/README.md) | The Quick-Change Pen Holder on a printed PETG flexure stage instead of rods and coil springs. |
 | [Pen Holder v2 Leaf Spring](Pen%20Holder%20v2%20Leaf%20Spring/README.md) | The Pen Holder with its coil spring swapped for a stack of printed PETG bow springs. The sliding guides stay. |
 | [Quick-Change Pen Holder v2 Leaf Spring](Quick-Change%20Pen%20Holder%20v2%20Leaf%20Spring/README.md) | The Quick-Change Pen Holder with its coil springs swapped for printed PETG bow springs on the same guide rods. |
+| [Modular Teach and Test Head](Modular%20Teach%20and%20Test%20Head/README.md) | Monolithic UTRA 6-1000 flange base with twin ergonomic J6 teach handles and a Ø52 mm modular nose, plus interchangeable payload/CoM weight carrier (Module A), rounded contact probe/insertion peg (Module B), and desktop target socket block. Modelled in SolidCraft. |
 
-Each folder holds one end effector: its README, the scripts that model and render it, its CAD exports in `STEP/`
+Each folder holds one end effector: its README, the scripts or CAD source that model and render it, its CAD exports in `STEP/`
 and `STLs/`, and its renders in `Renders/`.
 
 The pen holders are parametric [build123d](https://github.com/gumyr/build123d) models: run `uv run <model>.py` in a
