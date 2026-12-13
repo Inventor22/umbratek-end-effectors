@@ -1,0 +1,12 @@
+{
+  "commands": [
+    {"command":"file.insert_step","params":{"path":"../Anchored/STEP/Jaw set.step","name":"Parallel fingers, pads and four pivots","link":false}},
+    {"command":"file.insert_step","params":{"path":"../PETG/STEP/Fixed hub.step","name":"Fixed electronics, lid and U-lock key","link":false}},
+    {"command":"file.insert_step","params":{"path":"../PETG/STEP/Detachable servo lead.step","name":"XL330 removable cable","link":false}},
+    {"command":"view.save","params":{"name":"Assembly","camera":{"target":[0,-3,81],"distance":423,"fov":0.54,"up":"z","yaw":2.58,"pitch":0.23,"roll":0}}},
+    {"command":"view.save","params":{"name":"Cable side","camera":{"target":[0,-5,78],"distance":455,"fov":0.54,"up":"z","yaw":-0.58,"pitch":0.19,"roll":0}}},
+    {"command":"view.set_home","params":{"camera":{"target":[0,-3,81],"distance":423,"fov":0.54,"up":"z","yaw":2.58,"pitch":0.23,"roll":0}}},
+    {"command":"view.apply","params":{"view":"Assembly"}},
+    {"command":"inspect.interference","params":{}}
+  ]
+}

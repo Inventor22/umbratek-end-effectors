@@ -1,0 +1,20 @@
+﻿Ref,Qty,Value,Footprint,Centre X mm,Centre Y mm,Notes
+J1,1,Tool leads,Tool4_J1,2,17,Four insulated leads from the removable tool board. Pin 1 square.
+F1,1,T1.6A 125VDC,UMT_250_F1,5.8,18.3,"Schurter UMT 250, 1.6 A time-lag. Check fault current."
+D1,1,S1M,SMA_D1,9.9,20.5,"S1M 1 A SMA, reverse polarity block"
+C1,1,100n 100V,C1206_C1,9.5,6,1206 X7R ceramic 100 V
+U1,1,THN 15-4811WI,THN15_U1,24.7,14,"TRACO Power THN 15-4811WI isolated 5 V 3 A converter, 18-75 V input"
+R1,1,1k,R0805_R1,18.7,28.715,0805 1% 0.125 W
+U2,1,VOS618A-3T,VOS618_U2,26,29.35,Vishay VOS618A-3T phototransistor optocoupler SSOP-4
+R3,1,10k,R0805_R3,59.7,3.6,0805 1% 0.125 W
+R2,1,1k,R0805_R2,18.7,32.765,0805 1% 0.125 W
+U3,1,VOS618A-3T,VOS618_U3,26,33.4,Vishay VOS618A-3T phototransistor optocoupler SSOP-4
+R4,1,10k,R0805_R4,59.7,6.15,0805 1% 0.125 W
+A1,1,XIAO RP2040,XIAO_SMD_A1,59.5,18,"Seeed Studio XIAO RP2040 original, no headers, USB toward right edge"
+D2,1,SS14,SMA_D2,60.25,33.55,SS14 SMA. Cathode toward XIAO. Prevents USB backfeed toward servo.
+R5,1,330R,R0805_R5,48,12.2,0805 1% 0.125 W
+R6,1,10k,R0805_R6,56,30.7,0805 1% 0.125 W
+C2,1,470u 10V,Al8_C2,42.8,20,"Panasonic EEEFK1A471P, positive end faces servo lead row"
+C3,1,10u 16V,C1206_C3,39.8,28,1206 X7R ceramic 16 V
+C4,1,1u 16V,C1206_C4,39.8,31.5,1206 X7R ceramic 16 V
+J2,1,XL330,DXL3_J2,48.5,31,"Cut JST EH pigtail. Solder leads in ROBOTIS order, verify connector orientation."

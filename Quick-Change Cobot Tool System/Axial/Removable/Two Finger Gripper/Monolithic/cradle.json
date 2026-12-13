@@ -1,0 +1,20 @@
+{
+  "commands": [
+    {"command":"file.insert_step","params":{"path":"STEP/Integral cradle.step","name":"One-piece PETG cradle","link":false}},
+    {"command":"file.insert_step","params":{"path":"STEP/Servo and pivots.step","name":"Motor, through pivots and front bearing","link":false}},
+    {"command":"file.insert_step","params":{"path":"../Anchored/STEP/Four supported arms.step","name":"Solid links and indexed drive","link":false}},
+    {"command":"file.insert_step","params":{"path":"STEP/Retaining cap.step","name":"Squeeze-release journal cap","link":false}},
+    {"command":"body.repair","params":{"body":"ROBOTIS XL330-M288-T","gap":0.003,"patch_holes":false,"name":"Heal STEP edges - ROBOTIS XL330-M288-T"}},
+    {"command":"body.repair","params":{"body":"DYNAMIXEL output horn","gap":0.003,"patch_holes":false,"name":"Heal STEP edges - DYNAMIXEL output horn"}},
+    {"command":"view.save","params":{"name":"Four pivots","camera":{"target":[0,1,86],"distance":228,"fov":0.54,"up":"z","yaw":2.67,"pitch":0.34,"roll":0}}},
+    {"command":"view.save","params":{"name":"Cap and bearing","camera":{"target":[-17,10,82],"distance":95,"fov":0.54,"up":"z","yaw":2.81,"pitch":0.22,"roll":0}}},
+    {"command":"view.save","params":{"name":"Top loading","camera":{"target":[0,1,86],"distance":228,"fov":0.54,"up":"z","yaw":2.86,"pitch":1.07,"roll":0}}},
+    {"command":"view.save","params":{"name":"Rear catch","camera":{"target":[-9,-12,78],"distance":181,"fov":0.54,"up":"z","yaw":-0.57,"pitch":0.33,"roll":0}}},
+    {"command":"view.save","params":{"name":"Shaft profile","camera":{"target":[-18,0,83],"distance":114,"fov":0.54,"up":"z","yaw":-1.5707963267948966,"pitch":0,"roll":0}}},
+    {"command":"view.set_home","params":{"camera":{"target":[0,1,86],"distance":228,"fov":0.54,"up":"z","yaw":2.67,"pitch":0.34,"roll":0}}},
+    {"command":"view.apply","params":{"view":"Four pivots"}},
+    {"command":"inspect.section","params":{"plane":"YZ","at":-18,"hatch":true,"save":"Front bearing and servo"}},
+    {"command":"inspect.section","params":{"clear":true}},
+    {"command":"inspect.interference","params":{}}
+  ]
+}

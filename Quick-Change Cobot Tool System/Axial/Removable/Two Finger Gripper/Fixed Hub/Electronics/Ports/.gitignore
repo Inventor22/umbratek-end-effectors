@@ -1,0 +1,4 @@
+# Desktop editor locks
+.*.pc.pcbcraft-lock
+~*.lck
+*.kicad_prl

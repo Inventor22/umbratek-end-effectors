@@ -1,0 +1,6 @@
+plate,parts,layer_mm,walls,fill_percent,material,support,layers,grams,minutes,warning
+00 Anchor test,2,0.20,5,40,Generic PETG @BBL H2C 0.4 nozzle,off,88,9.1,34,
+03 Anchored palm,1,0.20,5,40,Generic PETG @BBL H2C 0.4 nozzle,bed only tree,267,78.8,219,
+04 Gears and links,4,0.16,5,55,Generic PETG @BBL H2C 0.4 nozzle,off,43,27.6,112,
+05 Front yoke,1,0.20,5,40,Generic PETG @BBL H2C 0.4 nozzle,off,83,22.3,65,
+05B Jaw pair,2,0.20,5,40,Generic PETG @BBL H2C 0.4 nozzle,off,190,39.1,98,

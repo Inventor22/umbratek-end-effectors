@@ -1,0 +1,7 @@
+(footprint "Bridge_Leads" (version 20221018) (generator pcbnew) (layer "F.Cu")
+  (attr smd)
+  (fp_text reference "REF**" (at 0 0) (layer "F.Fab") hide (effects (font (size .7 .7) (thickness .1))))
+  (fp_text value "Bridge_Leads" (at 0 0) (layer "F.Fab") hide (effects (font (size .7 .7) (thickness .1))))
+  (pad "1" smd rect (at -2.5 0) (size 1.8 2.8) (layers "F.Cu" "F.Mask"))
+  (pad "2" smd rect (at 0 0) (size 1.8 2.8) (layers "F.Cu" "F.Mask"))
+  (pad "3" smd rect (at 2.5 0) (size 1.8 2.8) (layers "F.Cu" "F.Mask")))

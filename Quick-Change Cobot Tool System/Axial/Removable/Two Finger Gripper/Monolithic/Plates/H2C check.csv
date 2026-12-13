@@ -1,0 +1,3 @@
+plate,parts,layer_mm,walls,fill_percent,material,support,layers,grams,minutes,warning
+00 Seat test,3,0.20,5,40,Generic PETG @BBL H2C 0.4 nozzle,off,40,6.7,24,
+03 Integral cradle,2,0.20,5,40,Generic PETG @BBL H2C 0.4 nozzle,critical tree on model and bed,253,102.1,268,

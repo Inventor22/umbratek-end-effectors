@@ -1,0 +1,4 @@
+Reference,Quantity,Part,Manufacturer,Face,Placement,Source
+PCB,1,Tool E1,Custom,both,24 x 14.6 x 1.6 mm two layer FR-4,Tool.kicad_pcb
+J1,0,Hard gold targets,PCB artwork,B.Cu,Exposed wear surfaces only,README.md
+J2,4,Insulated conductors,Specified by integrator,F.Cu,Size to current and voltage after interface verification,README.md

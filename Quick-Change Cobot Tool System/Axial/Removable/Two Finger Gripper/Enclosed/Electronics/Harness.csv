@@ -1,0 +1,12 @@
+Item,Quantity,Make,Part,Use,Check,Reference
+Communication bridge,1,ROBOTIS,902-0180-000,RS-485 to TTL,Check plug height and V-cut spacing,https://docs.robotis.com/docs/parts/interface/dxl_bridge/
+Gripper actuator,1,ROBOTIS,XL330-M288-T,5 V TTL servo,Use front output horn,https://emanual.robotis.com/docs/en/dxl/x/xl330-m288/
+RS-485 plug,1,JST,EHR-04,GripPower J2 to bridge,Pin 1 GND / 2 regulated 5 V / 3 D+ / 4 D-,https://docs.robotis.com/docs/parts/interface/dxl_bridge/
+TTL plugs,2,JST,EHR-03,Bridge to servo,Pin 1 GND / 2 regulated 5 V / 3 DATA. Omit for assembled cable,https://docs.robotis.com/docs/parts/interface/dxl_bridge/
+Crimp terminals,10,JST,SEH-001T-P0.6,Four for RS-485 plug plus six for both TTL plugs,Match wire and insulation to crimp spec. Omit six if using assembled TTL lead,https://www.jst-mfg.com/product/pdf/eng/eEH.pdf
+Tool lead set,1,Custom,Four insulated conductors,Tool J2 to GripPower J1,Keep data together. Size supply wires to protected source. Fit strain relief,Tool/README.md
+Bridge lead set,1,Custom,Four insulated conductors,GripPower J2 to EHR-04,Check housing orientation and finished length,Power/README.md
+Servo cable,1,ROBOTIS or custom,Three conductors EH to EH,Bridge to XL330 rear socket,Check continuity and bend radius at hood,https://emanual.robotis.com/docs/en/dxl/x/xl330-m288/
+Insulating spacers,1,Custom,14 x 38 x 1.6 mm,Bridge bed,Allow room for solder joints and V-cut remnants,../Vendor/Bridge.md
+Insulating ties,2,Fit to board,2.5 mm wide,Bridge to GripPower,Check lock clearance and component compression,Power/README.md
+Wrist jumper harness,0,Do not fit,Open by default,Four links only after verification,Leave all 16 lands open until verified,Wrist/LinkWorksheet.csv

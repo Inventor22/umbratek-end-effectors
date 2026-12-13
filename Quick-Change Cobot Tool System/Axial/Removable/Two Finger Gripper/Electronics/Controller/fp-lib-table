@@ -1,0 +1,1 @@
+(fp_lib_table (lib (name "GripLocal")(type "KiCad")(uri "${KIPRJMOD}/GripLocal.pretty")(options "")(descr "GripBridge local library")))

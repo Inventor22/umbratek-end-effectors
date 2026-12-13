@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "filename": "Wrist.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.45,
+        "min_track_width": 0.25,
+        "min_hole_clearance": 0.25,
+        "min_copper_edge_clearance": 0.4
+      }
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.45,
+        "track_width": 0.3,
+        "via_diameter": 0.85,
+        "via_drill": 0.4
+      }
+    ],
+    "meta": {
+      "version": 3
+    }
+  }
+}

@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "AxialContacts")(type "KiCad")(uri "${KIPRJMOD}/AxialContacts.pretty")(options "")(descr "Gripper interface")))

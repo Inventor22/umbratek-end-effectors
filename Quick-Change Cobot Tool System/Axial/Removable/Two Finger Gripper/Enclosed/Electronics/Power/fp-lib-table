@@ -1,0 +1,1 @@
+(fp_lib_table (lib (name "PowerLocal")(type "KiCad")(uri "${KIPRJMOD}/PowerLocal.pretty")(options "")(descr "GripPower local library")))

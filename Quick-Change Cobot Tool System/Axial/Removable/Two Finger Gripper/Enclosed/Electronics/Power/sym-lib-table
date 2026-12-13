@@ -1,0 +1,1 @@
+(sym_lib_table (lib (name "PowerLocal")(type "KiCad")(uri "${KIPRJMOD}/PowerLocal.kicad_sym")(options "")(descr "GripPower local library")))

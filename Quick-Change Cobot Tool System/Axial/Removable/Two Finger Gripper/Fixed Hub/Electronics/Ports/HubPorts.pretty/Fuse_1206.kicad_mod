@@ -1,0 +1,8 @@
+(footprint "Fuse_1206" (version 20221018) (generator pcbnew) (layer "F.Cu")
+  (attr smd)
+  (fp_text reference "REF**" (at 0 0) (layer "F.Fab") hide (effects (font (size .7 .7) (thickness .1))))
+  (fp_text value "Fuse_1206" (at 0 0) (layer "F.Fab") hide (effects (font (size .7 .7) (thickness .1))))
+  (fp_rect (start -1.55 -0.775) (end 1.55 0.775) (stroke (width 0.1) (type default)) (fill none) (layer "F.Fab"))
+  (fp_rect (start -2.6 -1.025) (end 2.6 1.025) (stroke (width 0.05) (type default)) (fill none) (layer "F.CrtYd"))
+  (pad "1" smd rect (at -1.725 0) (size 1.25 1.65) (layers "F.Cu" "F.Mask" "F.Paste"))
+  (pad "2" smd rect (at 1.725 0) (size 1.25 1.65) (layers "F.Cu" "F.Mask" "F.Paste")))

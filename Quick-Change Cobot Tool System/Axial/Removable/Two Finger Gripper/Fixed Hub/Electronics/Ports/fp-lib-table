@@ -1,0 +1,1 @@
+(fp_lib_table (lib (name "HubPorts")(type "KiCad")(uri "${KIPRJMOD}/HubPorts.pretty")(options "")(descr "Fixed hub ports")))

@@ -1,0 +1,10 @@
+plate,parts,layer_mm,walls,fill_percent,material,support,layers,grams,minutes,warning
+00 Cradle test,1,0.20,5,40,Generic PETG @BBL H2C 0.4 nozzle,off,137,14.9,43,
+01 Arm enclosure,1,0.20,5,40,Generic PETG @BBL H2C 0.4 nozzle,normal,310,106.9,260,
+02 Receiver lid,1,0.20,5,40,Generic PETG @BBL H2C 0.4 nozzle,normal,166,86.1,238,
+03 Servo palm,1,0.20,5,40,Generic PETG @BBL H2C 0.4 nozzle,bed only tree,241,75.4,211,
+04 Gears and links,4,0.16,5,55,Generic PETG @BBL H2C 0.4 nozzle,off,43,23.1,100,
+05 Jaws and bridge,3,0.20,5,40,Generic PETG @BBL H2C 0.4 nozzle,off,190,46.7,116,
+06 Fork and bezel,2,0.16,5,100,Generic PETG @BBL H2C 0.4 nozzle,off,47,9.7,36,
+07 Accessory blank,1,0.20,5,40,Generic PETG @BBL H2C 0.4 nozzle,normal,192,36.8,104,
+08 Grip pads - TPU,2,0.20,3,100,Bambu TPU 95A @BBL H2C 0.4 nozzle,off,10,2.7,18,

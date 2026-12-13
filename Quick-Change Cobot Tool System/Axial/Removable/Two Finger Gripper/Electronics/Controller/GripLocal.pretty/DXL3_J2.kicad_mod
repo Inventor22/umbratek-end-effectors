@@ -1,0 +1,7 @@
+(footprint "DXL3_J2" (version 20221018) (generator pcbnew) (layer "F.Cu")
+  (attr through_hole)
+  (fp_text reference "REF**" (at 0 0) (layer "F.Fab") (effects (font (size 0.75 0.75) (thickness 0.12))))
+  (fp_text value "DXL3_J2" (at 0 1) (layer "F.Fab") hide (effects (font (size 0.7 0.7) (thickness 0.1))))
+  (pad "1" thru_hole rect (at -3.5 0) (size 2.3 2.3) (drill 1.15) (layers "*.Cu" "*.Mask") )
+  (pad "2" thru_hole circle (at 0 0) (size 2.3 2.3) (drill 1.15) (layers "*.Cu" "*.Mask") )
+  (pad "3" thru_hole circle (at 3.5 0) (size 2.3 2.3) (drill 1.15) (layers "*.Cu" "*.Mask") ))

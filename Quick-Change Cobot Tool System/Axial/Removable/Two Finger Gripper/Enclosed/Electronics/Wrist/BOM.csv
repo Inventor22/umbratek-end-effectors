@@ -1,0 +1,6 @@
+Reference,Quantity,Part,Manufacturer,Face,Placement,Source
+PCB,1,Wrist E1,Custom,both,46 mm diameter x 1.6 mm two layer FR-4,Wrist.kicad_pcb
+"J1 pads 5 6 8 9 10 12",6,P70-1100045R,Harwin,F.Cu,Fit only six indicated positions,https://www.harwin.com/products/P70-1100045R
+"J3 J4",2,814-22-008-30-000101,Mill-Max,B.Cu,Only if J6 has matching flat contact banks,https://datasheet.octopart.com/814-22-008-30-000101-Mill-Max-datasheet-180694772.pdf
+"J2 J5 J6",0,Exposed solder lands,PCB artwork,B.Cu,Leave every wire option open until J6 verified,README.md
+WIRE,0,Insulated jumpers,DNP by default,B.Cu,Size and document fitted links only after wrist verification,README.md

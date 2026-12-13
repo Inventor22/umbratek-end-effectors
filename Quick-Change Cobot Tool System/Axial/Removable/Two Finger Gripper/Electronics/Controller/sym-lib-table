@@ -1,0 +1,1 @@
+(sym_lib_table (lib (name "GripLocal")(type "KiCad")(uri "${KIPRJMOD}/GripLocal.kicad_sym")(options "")(descr "GripBridge local library")))

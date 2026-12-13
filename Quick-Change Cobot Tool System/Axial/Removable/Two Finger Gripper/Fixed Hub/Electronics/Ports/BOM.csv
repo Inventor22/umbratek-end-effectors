@@ -1,0 +1,12 @@
+Reference,Qty,Manufacturer,Part,Description,Source
+PCB,1,Custom,Ports F1,36 x 15 x 1.6 mm two-layer FR4 with 35 um copper target,Ports.kicad_pcb
+J1,1,Custom,Bridge pigtail,Three 22 AWG insulated wires soldered to rear PCB lands and crimped to bridge TTL plug,Pinout.csv
+J2,1,JST,B3B-EH-A,Three-pole 2.50 mm pitch vertical header for external DYNAMIXEL TTL,https://www.jst-mfg.com/product/pdf/eng/eEH.pdf
+J3,1,JST,B2B-EH-A,Two-pole 2.50 mm pitch vertical header for external power only,https://www.jst-mfg.com/product/pdf/eng/eEH.pdf
+F1,1,Bourns,SF-1206F050-2,500 mA fast acting fuse in series with J3.2 on back of board,https://www.bourns.com/docs/product-datasheets/sf-1206f.pdf
+Bridge pigtail plug,1,JST,EHR-3,Three-way plug for J1 pigtail at TTL side of bridge,https://docs.robotis.com/docs/parts/interface/dxl_bridge/
+Internal contacts,3,JST,SEH-001T-P0.6,Crimp contacts for internal bridge pigtail. Match insulation and conductor to tooling.,https://www.jst-mfg.com/product/pdf/eng/eEH.pdf
+Servo harness plugs,2,JST,EHR-3,J2 to XL330 pigtail. Omit if using an assembled three-wire DYNAMIXEL cable.,https://docs.robotis.com/docs/parts/interface/dxl_bridge/
+Servo harness contacts,6,JST,SEH-001T-P0.6,Omit if using an assembled three-wire DYNAMIXEL cable.,https://www.jst-mfg.com/product/pdf/eng/eEH.pdf
+Aux harness plug,1,JST,EHR-2,Optional power accessory mating plug,https://www.jst-mfg.com/product/pdf/eng/eEH.pdf
+Aux harness contacts,2,JST,SEH-001T-P0.6,Optional accessory pigtail for J3,https://www.jst-mfg.com/product/pdf/eng/eEH.pdf

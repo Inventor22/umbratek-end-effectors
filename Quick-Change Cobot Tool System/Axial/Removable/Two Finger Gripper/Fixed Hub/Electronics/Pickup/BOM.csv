@@ -1,0 +1,5 @@
+Reference,Quantity,Part,Manufacturer,Face,Placement,Source
+PCB,1,Pickup F1,Custom,both,46 mm diameter x 1.6 mm two layer FR-4,Pickup.kicad_pcb
+"J3 J4",2,814-22-008-30-000101,Mill-Max,B.Cu,Only if J6 has matching flat contact banks,https://datasheet.octopart.com/814-22-008-30-000101-Mill-Max-datasheet-180694772.pdf
+J1,4,Insulated leads,Custom,F.Cu,To GripPower J1 in order. Size after electrical verification,README.md
+"J2 J5 J6",0,Rear links,Custom,B.Cu,Leave all open until hardware verification,LinkWorksheet.csv
