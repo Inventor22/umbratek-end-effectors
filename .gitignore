@@ -1,5 +1,8 @@
 # SolidWorks lock files, created while a part or assembly is open
 ~$*
 
+# SolidCraft document locks while a design is open
+.~*.sc.lock
+
 # Python
 __pycache__/

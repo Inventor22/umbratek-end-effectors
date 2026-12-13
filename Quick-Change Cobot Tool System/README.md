@@ -1,5 +1,14 @@
 # Quick-Change Cobot Tool System (UTRA 6-1000)
 
+**For a powered tool, start with the [axial push-in prototype](Axial/README.md).**
+All five heads now have a straight-in option that moves the working end 15 mm closer to J6.
+A one-piece holder guides a PETG fork over the foot. Lift the rounded end to free the half-pill from its recess. Choose the [removable fork](Axial/Removable/README.md) for a smooth holder roof and solid tines, or the [captive fork](Axial/README.md) to keep it on the holder.
+A fixed board separates the tool contact pattern from the J6 connector. See the
+[interface measurements](Axial/README.md#check-the-physical-j6-before-wiring) before using any electrical dimensions or voltages below.
+Neither version has a validated load rating.
+
+## Original side-entry design
+
 ![Full kit overview](Renders/Render%200%20-%20Full%20Kit%20Overview.png)
 
 A zero-protrusion quick-change end-effector system for the UmbraTek UTRA 6-1000 robotic arm, modelled parametrically in SolidCraft.
